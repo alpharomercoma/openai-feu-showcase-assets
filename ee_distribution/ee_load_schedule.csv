@@ -1,0 +1,8 @@
+circuit_id,load,room_or_area,va,demand_factor,demand_va,breaker,conductor,grounding,notes
+L1,lighting,"living_kitchen, hallway, bath",600,1.0,600.0,UNKNOWN / draft 15 A placeholder,UNKNOWN / draft 14 AWG copper placeholder,UNKNOWN,Illustrative lighting circuit only; not code-compliant.
+L2,lighting,bedrooms,900,1.0,900.0,UNKNOWN / draft 15 A placeholder,UNKNOWN / draft 14 AWG copper placeholder,UNKNOWN,Illustrative bedroom lighting circuit.
+CO1,convenience outlets,living_kitchen,1800,1.0,1800.0,UNKNOWN / draft 20 A placeholder,UNKNOWN / draft 12 AWG copper placeholder,UNKNOWN,Convenience outlets at one per 3.5 m nominal wall spacing.
+CO2,convenience outlets,"bedrooms, hallway",1800,1.0,1800.0,UNKNOWN / draft 20 A placeholder,UNKNOWN / draft 12 AWG copper placeholder,UNKNOWN,Convenience outlets at one per 3.5 m nominal wall spacing.
+CO3,bath convenience outlet,bath,1200,1.0,1200.0,UNKNOWN / draft 20 A GFCI placeholder,UNKNOWN / draft 12 AWG copper placeholder,UNKNOWN,GFCI mention is draft companion data only.
+D1,detector power run,all detectors,300,1.0,300.0,UNKNOWN,UNKNOWN,UNKNOWN,Detector power/control behavior UNKNOWN.
+ATS,genset transfer feed,genset electrical-output datum to transfer switch to panel,6600,1.0,6600.0,UNKNOWN,UNKNOWN,UNKNOWN,Illustrative transfer feed from ME datum; no rating validation.

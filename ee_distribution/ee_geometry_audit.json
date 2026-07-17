@@ -1,0 +1,91 @@
+{
+  "files": {
+    "architecture_only": {
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        4000.0,
+        6850.0
+      ],
+      "bbox_matches_ce_export": true,
+      "units_mm": true,
+      "open_polylines": 0,
+      "text_entities": 0
+    },
+    "electrical_only": {
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        4000.0,
+        6850.0
+      ],
+      "bbox_matches_ce_export": true,
+      "units_mm": true,
+      "open_polylines": 0,
+      "text_entities": 0
+    },
+    "combined_overlay": {
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        4000.0,
+        6850.0
+      ],
+      "bbox_matches_ce_export": true,
+      "units_mm": true,
+      "open_polylines": 0,
+      "text_entities": 0
+    }
+  },
+  "checks": {
+    "identical_xy_bounding_box_and_shared_origin": true,
+    "ce_rooms_present_in_ee_layer": true,
+    "room_presence": {
+      "living_kitchen": true,
+      "hallway": true,
+      "bath": true,
+      "bedroom_1": true,
+      "bedroom_2": true,
+      "bedroom_3": true
+    },
+    "corridor_raceway_inside_corridor": true,
+    "every_perimeter_outlet_on_exterior_wall": true,
+    "each_luminaire_at_room_centroid": true,
+    "luminaire_checks": {
+      "living_kitchen": true,
+      "hallway": true,
+      "bath": true,
+      "bedroom_1": true,
+      "bedroom_2": true,
+      "bedroom_3": true
+    },
+    "panel_matches_ce_service_entry": true,
+    "genset_transfer_point_matches_ce_genset_pad_and_me_datum": true,
+    "floating_wall_elements": [],
+    "upper_left_black_region": "empty canvas / unassigned CE floor area"
+  },
+  "points": {
+    "panel_center": [
+      0.0,
+      -4550.0
+    ],
+    "service_entrance": [
+      0.0,
+      -4800.0
+    ],
+    "genset_output_plan_point": [
+      530.0,
+      6059.0
+    ],
+    "main_corridor_raceway_checked_segment": [
+      [
+        0.0,
+        -4550.0
+      ],
+      [
+        0.0,
+        4800.0
+      ]
+    ]
+  }
+}

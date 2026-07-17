@@ -1,0 +1,86 @@
+{
+  "scanned_plan_circuit_ids": [
+    "L1",
+    "L2",
+    "CO1",
+    "CO2",
+    "CO3",
+    "D1",
+    "ATS"
+  ],
+  "legend_circuit_ids": [
+    "L1",
+    "L2",
+    "CO1",
+    "CO2",
+    "CO3",
+    "D1",
+    "ATS"
+  ],
+  "legend_matches_scan_exactly": true,
+  "position_facts_unchanged": true,
+  "position_diff_keys": [],
+  "architecture_footprint_unchanged": true,
+  "origin_unchanged": true,
+  "files": {
+    "architecture_only": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        4000.0,
+        6850.0
+      ],
+      "text_entities": 0,
+      "open_lwpolylines": 0,
+      "room_fill_layers": {
+        "arch_room_fills": 13
+      },
+      "layer_colors": {
+        "arch_room_fills": 8,
+        "arch_base_rooms": 8,
+        "arch_base_walls": 8
+      }
+    },
+    "electrical_only": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        6500.0,
+        6850.0
+      ],
+      "text_entities": 0,
+      "open_lwpolylines": 0,
+      "room_fill_layers": {
+        "arch_room_fills": 7
+      },
+      "layer_colors": {
+        "arch_room_fills": 8,
+        "arch_base_rooms": 8,
+        "arch_base_walls": 8,
+        "ee_title_block": 8
+      }
+    },
+    "combined_overlay": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        6500.0,
+        6850.0
+      ],
+      "text_entities": 0,
+      "open_lwpolylines": 0,
+      "room_fill_layers": {
+        "arch_room_fills": 13
+      },
+      "layer_colors": {
+        "arch_room_fills": 8,
+        "arch_base_rooms": 8,
+        "arch_base_walls": 8,
+        "ee_title_block": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "code": "L1",
+    "layer": "ee_L1_lighting",
+    "meaning": "Lighting circuit for living_kitchen, hallway, bath, upper_left_rear_room"
+  },
+  {
+    "code": "L2",
+    "layer": "ee_L1_lighting",
+    "meaning": "Lighting circuit for bedrooms"
+  },
+  {
+    "code": "CO1",
+    "layer": "ee_CO1_outlets",
+    "meaning": "Living/kitchen convenience outlets"
+  },
+  {
+    "code": "CO2",
+    "layer": "ee_CO1_outlets",
+    "meaning": "Bedroom, hallway, and upper_left_rear_room convenience outlets"
+  },
+  {
+    "code": "CO3",
+    "layer": "ee_CO1_outlets",
+    "meaning": "Bath convenience outlet"
+  },
+  {
+    "code": "D1",
+    "layer": "ee_D1_detector_power",
+    "meaning": "Detector power/control run"
+  },
+  {
+    "code": "ATS",
+    "layer": "ee_genset_tie",
+    "meaning": "Genset output datum to transfer switch to panel"
+  }
+]

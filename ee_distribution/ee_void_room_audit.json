@@ -1,0 +1,172 @@
+{
+  "raw_ce_exported_room_polygons": 6,
+  "previous_ee_rendered_imported_rooms": 6,
+  "completed_ee_rendered_room_fills": 7,
+  "missing_room_name": "upper_left_rear_room",
+  "missing_room_polygon": [
+    [
+      -3800.0,
+      1200.0
+    ],
+    [
+      -700.0,
+      1200.0
+    ],
+    [
+      -700.0,
+      4800.0
+    ],
+    [
+      -3800.0,
+      4800.0
+    ]
+  ],
+  "files": {
+    "architecture_only": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        4000.0,
+        6850.0
+      ],
+      "ce_footprint_lock_ok": true,
+      "room_fill_contours": 7,
+      "imported_ce_room_contours": 6,
+      "text_entities": 0,
+      "open_lwpolylines": 0
+    },
+    "electrical_only": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        6500.0,
+        6850.0
+      ],
+      "ce_footprint_lock_ok": true,
+      "room_fill_contours": 7,
+      "imported_ce_room_contours": 0,
+      "text_entities": 0,
+      "open_lwpolylines": 0
+    },
+    "combined_overlay": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        6500.0,
+        6850.0
+      ],
+      "ce_footprint_lock_ok": true,
+      "room_fill_contours": 7,
+      "imported_ce_room_contours": 6,
+      "text_entities": 0,
+      "open_lwpolylines": 0
+    },
+    "legacy_combined": {
+      "units_mm": true,
+      "bbox_xy": [
+        -4000.0,
+        -5000.0,
+        6500.0,
+        6850.0
+      ],
+      "ce_footprint_lock_ok": true,
+      "room_fill_contours": 7,
+      "imported_ce_room_contours": 6,
+      "text_entities": 0,
+      "open_lwpolylines": 0
+    }
+  },
+  "room_checks": {
+    "living_kitchen": {
+      "source": "ce_interface",
+      "centroid": [
+        -2250.0,
+        -2800.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 2,
+      "passes": true
+    },
+    "hallway": {
+      "source": "ce_interface",
+      "centroid": [
+        0.0,
+        0.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 2,
+      "passes": true
+    },
+    "bath": {
+      "source": "ce_interface",
+      "centroid": [
+        -2250.0,
+        200.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 1,
+      "passes": true
+    },
+    "bedroom_1": {
+      "source": "ce_interface",
+      "centroid": [
+        2250.0,
+        -3000.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 2,
+      "passes": true
+    },
+    "bedroom_2": {
+      "source": "ce_interface",
+      "centroid": [
+        2250.0,
+        300.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 1,
+      "passes": true
+    },
+    "bedroom_3": {
+      "source": "ce_interface",
+      "centroid": [
+        2250.0,
+        3300.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 2,
+      "passes": true
+    },
+    "upper_left_rear_room": {
+      "source": "inferred_from_ce_geometry",
+      "centroid": [
+        -2250.0,
+        3000.0
+      ],
+      "has_floor_fill": true,
+      "luminaire_at_centroid": true,
+      "switch_count": 1,
+      "outlet_count": 2,
+      "passes": true
+    }
+  },
+  "all_rooms_have_floor_fill_and_electrical": true,
+  "ce_footprint_lock_all_views": true,
+  "no_text_entities": true,
+  "no_open_lwpolylines": true
+}
