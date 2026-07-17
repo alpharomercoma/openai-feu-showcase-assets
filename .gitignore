@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# CAD viewer / snapshot working dirs (regenerated from *_snapshot_job.json)
+snapshots/
+
+# Packaging archives (alpha.zip is a bundled copy of the asset folders)
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
