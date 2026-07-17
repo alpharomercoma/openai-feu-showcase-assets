@@ -1,0 +1,70 @@
+{
+  "status": "companion design artifact only; electrical behavior not CAD-validated",
+  "nets": {
+    "VBAT": [
+      "J1.1",
+      "B1.POS",
+      "U1.VDD",
+      "U2.VCC",
+      "R2.1",
+      "R4.1",
+      "BZ1.1"
+    ],
+    "GND": [
+      "J1.2",
+      "B1.NEG",
+      "U1.VSS",
+      "U2.GND",
+      "D1.K",
+      "Q1.A",
+      "R3.2",
+      "TH1.2",
+      "LED1.K",
+      "BZ1.2"
+    ],
+    "IR_DRIVE": [
+      "U1.GPIO_IR",
+      "R1.1"
+    ],
+    "IR_LED_A": [
+      "R1.2",
+      "D1.A"
+    ],
+    "PHOTO_SENSE": [
+      "Q1.K",
+      "U2.IN_PLUS"
+    ],
+    "SMOKE_THRESHOLD": [
+      "R2.2",
+      "R3.1",
+      "U2.IN_MINUS"
+    ],
+    "SMOKE_DIGITAL": [
+      "U2.OUT",
+      "U1.GPIO_SMOKE"
+    ],
+    "HEAT_DIVIDER": [
+      "R4.2",
+      "TH1.1",
+      "U1.ADC_HEAT"
+    ],
+    "STATUS_LED": [
+      "U1.GPIO_LED",
+      "R5.1"
+    ],
+    "STATUS_LED_A": [
+      "R5.2",
+      "LED1.A"
+    ],
+    "BUZZER_DRIVE": [
+      "U1.GPIO_BUZZ",
+      "BZ1.1"
+    ]
+  },
+  "unknowns": [
+    "Exact MCU pinout UNKNOWN",
+    "Exact comparator pinout UNKNOWN",
+    "Exact values and thresholds UNKNOWN",
+    "Piezo driver circuit UNKNOWN"
+  ]
+}

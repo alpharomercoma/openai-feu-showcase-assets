@@ -1,0 +1,17 @@
+REF,QTY,DESCRIPTION,PACKAGE_OR_ENVELOPE,CAD_LABEL,MATERIAL,STATUS
+PCB1,1,50 mm round populated PCB,50 mm dia x 1.6 mm,pcb:50mm_round,FR4 UNKNOWN grade,specified diameter
+CH1,1,Photoelectric smoke chamber shell,21 mm dia x 9 mm assumed,photoelectric_smoke_chamber:outer_labyrinth_shell,black plastic UNKNOWN,assumed
+CHB1-6,6,Internal labyrinth baffle bodies,1.2 x 8.2 x 7.5 mm assumed,photoelectric_smoke_chamber:labyrinth_baffle_*,black plastic UNKNOWN,assumed
+D1,1,IR LED body,UNKNOWN radial body envelope,ir_led_body:through_hole_radial,UNKNOWN,package UNKNOWN
+Q1,1,Photodiode body,UNKNOWN radial body envelope,photodiode_body:through_hole_radial,UNKNOWN,package UNKNOWN
+U1,1,MCU,QFN UNKNOWN size; 6 x 6 x 0.9 mm CAD envelope,mcu:qfn_unknown_package,UNKNOWN,package UNKNOWN
+U2,1,Comparator,UNKNOWN; 5 x 4 x 1.2 mm CAD envelope,comparator:unknown_package,UNKNOWN,package UNKNOWN
+R/C,10,0603/0805 passive bodies,0603 and 0805 CAD envelopes,passive_body:*,ceramic/resistive UNKNOWN,values UNKNOWN
+BZ1,1,"Piezo buzzer, PCB underside",16 mm dia x 3.2 mm assumed,piezo_buzzer:16mm:underside,UNKNOWN,diameter specified
+LED1,1,Status LED,UNKNOWN; 3.2 mm dia CAD envelope,status_led:unknown_package,UNKNOWN,package UNKNOWN
+TH1,1,Thermistor for heat,UNKNOWN; 3.2 x 2.0 x 2.4 mm CAD envelope,thermistor:unknown_package,UNKNOWN,package UNKNOWN
+J1,1,2-pin screw terminal,UNKNOWN pitch; 10.5 x 8 x 7 mm CAD envelope,screw_terminal:2_pin_unknown_pitch,UNKNOWN,pitch UNKNOWN
+B1,1,CR123A battery holder,UNKNOWN holder; 36 x 18 x 5 mm CAD envelope,cr123a_holder:envelope_unknown,UNKNOWN,part number UNKNOWN
+BASE,1,Ceiling base and side wall,68 mm dia assumed,enclosure_base:*,plastic UNKNOWN,assumed
+DOME,1,Vented dome shell,68 mm dia x 26 mm cap assumed,enclosure_dome:vented_shell,plastic UNKNOWN,assumed
+BOSS,4,M4 mounting bosses,"M4 clearance 4.5 mm, 48 mm bolt circle assumed",m4_boss:*,plastic UNKNOWN,M4 specified; layout assumed

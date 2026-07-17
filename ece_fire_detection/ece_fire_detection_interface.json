@@ -1,0 +1,172 @@
+{
+  "module": "ECE fire-detection module",
+  "cad_units": "mm",
+  "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+  "stl_path": "models/ece_fire_detection/ece_fire_detection_module.stl",
+  "bounding_box_mm": {
+    "min": [
+      -34.0,
+      -33.904929,
+      -5.0
+    ],
+    "max": [
+      34.0,
+      33.904929,
+      29.0
+    ],
+    "size": [
+      68.0,
+      67.809858,
+      34.0
+    ]
+  },
+  "named_datums": {
+    "pcb_center": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "ceiling_mount_datum": {
+      "plane": "XY",
+      "origin": [
+        0.0,
+        0.0,
+        -5.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "description": "Back face of ceiling base plate; mate to CE ceiling host."
+    },
+    "room_facing_axis": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "mounting_points": [
+    {
+      "name": "m4_boss_1",
+      "center": [
+        16.970563,
+        16.970563,
+        -5.0
+      ],
+      "clearance_diameter": 4.5
+    },
+    {
+      "name": "m4_boss_2",
+      "center": [
+        -16.970563,
+        16.970563,
+        -5.0
+      ],
+      "clearance_diameter": 4.5
+    },
+    {
+      "name": "m4_boss_3",
+      "center": [
+        -16.970563,
+        -16.970563,
+        -5.0
+      ],
+      "clearance_diameter": 4.5
+    },
+    {
+      "name": "m4_boss_4",
+      "center": [
+        16.970563,
+        -16.970563,
+        -5.0
+      ],
+      "clearance_diameter": 4.5
+    }
+  ],
+  "connector_position": {
+    "name": "J1_2_pin_screw_terminal",
+    "center": [
+      8.0,
+      18.0,
+      4.3
+    ],
+    "envelope_mm": [
+      10.5,
+      8.0,
+      7.0
+    ],
+    "orientation": "+Y board edge, wire entry UNKNOWN"
+  },
+  "footprint_polygon_mm": [
+    [
+      34.0,
+      0.0
+    ],
+    [
+      24.041631,
+      24.041631
+    ],
+    [
+      0.0,
+      34.0
+    ],
+    [
+      -24.041631,
+      24.041631
+    ],
+    [
+      -34.0,
+      0.0
+    ],
+    [
+      -24.041631,
+      -24.041631
+    ],
+    [
+      0.0,
+      -34.0
+    ],
+    [
+      24.041631,
+      -24.041631
+    ]
+  ],
+  "required_clearances_mm": {
+    "radial_keepout_from_module_center": 36.0,
+    "room_side_depth_from_ceiling_mount_datum": 34.0,
+    "connector_service_keepout": {
+      "center": [
+        8.0,
+        23.0,
+        4.3
+      ],
+      "size": [
+        14.0,
+        14.0,
+        10.0
+      ],
+      "status": "assumed"
+    },
+    "smoke_vent_external_clearance": "UNKNOWN; detector airflow/code clearance not CAD-validated"
+  },
+  "unknowns": [
+    "Exact component manufacturers and packages UNKNOWN unless stated",
+    "Electrical behavior, sensitivity, alarm audibility, thermal behavior, and code compliance not validated by CAD",
+    "Material and manufacturing process UNKNOWN"
+  ]
+}
