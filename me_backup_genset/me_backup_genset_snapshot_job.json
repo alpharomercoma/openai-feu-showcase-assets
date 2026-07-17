@@ -1,0 +1,29 @@
+{
+  "input": "models/me_backup_genset/me_backup_genset_module.step",
+  "mode": "view",
+  "outputs": [
+    {
+      "path": "/home/ubuntu/openai-2/models/me_backup_genset/snapshots/iso.png",
+      "camera": "iso"
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/me_backup_genset/snapshots/iso_opposite.png",
+      "camera": {
+        "direction": [-1, 1, -0.8]
+      }
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/me_backup_genset/snapshots/top_ortho.png",
+      "camera": "top"
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/me_backup_genset/snapshots/front_ortho.png",
+      "camera": "front"
+    }
+  ],
+  "render": {
+    "viewLabels": true,
+    "padding": 0.12,
+    "sizeProfile": "assembly"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "module": "ME backup genset",
+  "cad_units": "mm",
+  "step_path": "models/me_backup_genset/me_backup_genset_module.step",
+  "stl_path": "models/me_backup_genset/me_backup_genset_module.stl",
+  "bounding_box_mm": {
+    "min": [
+      -600.0,
+      -325.0,
+      0.0
+    ],
+    "max": [
+      600.0,
+      325.0,
+      585.0
+    ],
+    "size": [
+      1200.0,
+      650.0,
+      585.0
+    ],
+    "status": "confirmed by CAD inspect"
+  },
+  "named_datums": {
+    "skid_center": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axes": {
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "z": [
+          0.0,
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "floor_mount_plane": {
+      "plane": "XY",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "description": "Skid footprint floor plane for CE host placement."
+    },
+    "electrical_output_datum": {
+      "origin": [
+        530.0,
+        134.0,
+        405.0
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "description": "Representative output lug block on control panel; electrical rating UNKNOWN."
+    }
+  },
+  "footprint_polygon_mm": [
+    [
+      -600.0,
+      -325.0
+    ],
+    [
+      600.0,
+      -325.0
+    ],
+    [
+      600.0,
+      325.0
+    ],
+    [
+      -600.0,
+      325.0
+    ]
+  ],
+  "required_clearances_mm": {
+    "service_clearance_rect": {
+      "min": [
+        -1200.0,
+        -925.0
+      ],
+      "max": [
+        1200.0,
+        925.0
+      ],
+      "size": [
+        2400.0,
+        1850.0
+      ],
+      "basis": "600 mm added to each side of the 1200 x 650 mm skid footprint"
+    },
+    "radiator_airflow": "UNKNOWN; not CAD-validated",
+    "exhaust_hot_zone": "UNKNOWN; not CAD-validated",
+    "fuel_service": "UNKNOWN; not CAD-validated"
+  },
+  "mounting_points": [
+    {
+      "name": "av_mount_1",
+      "center": [
+        -435.0,
+        -235.0,
+        0.0
+      ]
+    },
+    {
+      "name": "av_mount_2",
+      "center": [
+        -435.0,
+        235.0,
+        0.0
+      ]
+    },
+    {
+      "name": "av_mount_3",
+      "center": [
+        435.0,
+        -235.0,
+        0.0
+      ]
+    },
+    {
+      "name": "av_mount_4",
+      "center": [
+        435.0,
+        235.0,
+        0.0
+      ]
+    }
+  ],
+  "unknowns": [
+    "Engine internals, exact displacement, compression, governor, starter, lubrication, and mounts UNKNOWN",
+    "Alternator windings, insulation, voltage, phase, frequency, AVR, and terminals UNKNOWN",
+    "Materials, fasteners, weld details, structural capacity, vibration, thermal behavior, emissions, acoustics, and code compliance UNKNOWN"
+  ]
+}

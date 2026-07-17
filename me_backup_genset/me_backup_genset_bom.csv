@@ -1,0 +1,14 @@
+ITEM,QTY,DESCRIPTION,CAD_LABEL,ENVELOPE_OR_SIZE,MATERIAL,STATUS
+SKID,1,Welded skid frame with rails/crossmembers,skid_frame:*,1200 x 650 mm assumed footprint,steel UNKNOWN grade,assumed
+AV,4,Anti-vibration mount stacks,av_mount:*,38 mm rubber body with washers assumed,rubber/steel UNKNOWN,representative
+ENG,1,Single-cylinder engine block/crankcase,engine:block_crankcase,300 x 230 x 190 mm assumed,UNKNOWN,representative
+CYL,1,Cylinder barrel and head,engine:cylinder_*,"70-84 mm radius bodies, 265 mm stack assumed",UNKNOWN,representative
+PST,1,Visible piston body,engine:piston_body_visible,48 mm radius x 34 mm assumed,UNKNOWN,internal geometry UNKNOWN
+CRK,1,Crankshaft stub and flywheel/coupling,engine:crankshaft_stub_to_alternator / engine:flywheel_coupling_disc,representative cylinders,steel UNKNOWN,representative
+ALT,1,Alternator stator/rotor/end bells,alternator:*,260 mm long stator housing assumed,UNKNOWN,windings/ratings UNKNOWN
+FTK,1,25 L fuel tank envelope,fuel_tank:25l_rectangular_envelope,"430 x 230 x 250 mm, 24.7 L gross envelope",UNKNOWN,25 L requested
+FLN,1,Fuel line path,fuel_line:*,8 mm radius representative tube segments,UNKNOWN,routing representative
+RAD,1,Radiator core and side tanks,radiator:*,80 x 470 x 450 mm assumed,UNKNOWN,thermal capacity UNKNOWN
+FAN,1,"Fan shroud, hub, six blades",fan:*,310 mm representative diameter,UNKNOWN,airflow UNKNOWN
+EXH,1,"Exhaust pipe, muffler, outlet, cap",exhaust:*,representative 22-72 mm radius bodies,UNKNOWN,emissions/acoustics UNKNOWN
+CTL,1,Control box and panel hardware,control_box:*,230 x 120 x 190 mm assumed,UNKNOWN,controls/wiring UNKNOWN
