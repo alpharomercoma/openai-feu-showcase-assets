@@ -1,0 +1,24 @@
+zone_id,zone_type,source,x_mm,y_mm,z_mm,step_path,status
+PIR-01,PIR motion,living_kitchen,-3630.0,-970.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-02,PIR motion,hallway,-530.0,4630.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-03,PIR motion,bath,-3630.0,1030.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-04,PIR motion,bedroom_1,870.0,-1370.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-05,PIR motion,bedroom_2,870.0,1630.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-06,PIR motion,bedroom_3,870.0,4630.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+PIR-07,PIR motion,upper_left_rear_room,-3630.0,4630.0,2150.0,models/cpe_intruder_detection/cpe_pir_corner_module.step,conceptual geometry only; coverage not validated
+CNT-01,door contact,front_door,-2900.0,-5000.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-02,window contact,living_front_window,-1500.0,-5000.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-03,window contact,bedroom_1_front_window,2400.0,-5000.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-04,window contact,bedroom_3_rear_window,2400.0,5000.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-05,window contact,living_left_window,-4000.0,-2900.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-06,window contact,bath_left_window,-4000.0,350.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-07,window contact,bedroom_1_right_window,4000.0,-3000.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-08,window contact,bedroom_2_right_window,4000.0,400.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+CNT-09,window contact,bedroom_3_right_window,4000.0,3100.0,1450.0,models/cpe_intruder_detection/cpe_contact_pair_module.step,conceptual geometry only; switch behavior not validated
+FIRE-01,monitored fire detector,living_kitchen,-2250.0,-2800.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+FIRE-02,monitored fire detector,hallway,0.0,0.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+FIRE-03,monitored fire detector,bath,-2250.0,200.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+FIRE-04,monitored fire detector,bedroom_1,2250.0,-3000.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+FIRE-05,monitored fire detector,bedroom_2,2250.0,300.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+FIRE-06,monitored fire detector,bedroom_3,2250.0,3300.0,2695.0,models/ece_fire_detection/ece_fire_detection_module.step,monitored zone registration only; detector behavior not validated
+CTRL-01,keypad control,front entry hallway,-520.0,-4550.0,1400.0,models/cpe_intruder_detection/cpe_wall_keypad_module.step,conceptual control point only; firmware/RF not validated

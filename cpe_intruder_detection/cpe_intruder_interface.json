@@ -1,0 +1,208 @@
+{
+  "module": "CPE intruder-detection and control",
+  "cad_units": "mm",
+  "step_paths": {
+    "pir_corner_module": "models/cpe_intruder_detection/cpe_pir_corner_module.step",
+    "contact_pair_module": "models/cpe_intruder_detection/cpe_contact_pair_module.step",
+    "wall_keypad_module": "models/cpe_intruder_detection/cpe_wall_keypad_module.step",
+    "placements": "models/cpe_intruder_detection/cpe_intruder_placements.step"
+  },
+  "glb_path": "models/cpe_intruder_detection/cpe_intruder_placements.glb",
+  "dxf_path": "models/cpe_intruder_detection/cpe_intruder_placements.dxf",
+  "zone_map_csv": "models/cpe_intruder_detection/cpe_zone_map.csv",
+  "source_interfaces": {
+    "ce": "models/ce_house/ce_house_interface.json",
+    "ece": "models/ece_fire_detection/ece_fire_detection_interface.json"
+  },
+  "room_basis": {
+    "ce_exported_rooms": 6,
+    "completed_rooms_used_for_pir": 7,
+    "inferred_rooms": [
+      "upper_left_rear_room"
+    ]
+  },
+  "placement_counts": {
+    "pir": 7,
+    "contacts": 9,
+    "monitored_fire_detectors": 6,
+    "keypads": 1,
+    "zones_total": 23
+  },
+  "bounding_boxes_mm": {
+    "pir_corner_module": {
+      "min": [
+        -40.5,
+        -34.85,
+        0.0
+      ],
+      "max": [
+        38.0,
+        58.5,
+        84.924503
+      ],
+      "size": [
+        78.5,
+        93.35,
+        84.924503
+      ],
+      "status": "confirmed by CAD inspect"
+    },
+    "contact_pair_module": {
+      "min": [
+        -45.0,
+        -7.5,
+        -1.5
+      ],
+      "max": [
+        45.0,
+        7.0,
+        10.0
+      ],
+      "size": [
+        90.0,
+        14.5,
+        11.5
+      ],
+      "status": "confirmed by CAD inspect"
+    },
+    "wall_keypad_module": {
+      "min": [
+        -39.0,
+        -21.491611,
+        0.0
+      ],
+      "max": [
+        39.0,
+        6.0,
+        118.0
+      ],
+      "size": [
+        78.0,
+        27.491611,
+        118.0
+      ],
+      "status": "confirmed by CAD inspect"
+    },
+    "placements": {
+      "min": [
+        -4007.5,
+        -5007.5,
+        1400.0
+      ],
+      "max": [
+        4007.5,
+        5007.5,
+        2212.0
+      ],
+      "size": [
+        8015.0,
+        10015.0,
+        812.0
+      ],
+      "status": "confirmed by CAD inspect"
+    }
+  },
+  "datums": {
+    "shared_origin": "house envelope center at floor plane",
+    "pir_local_corner_mount_datum": {
+      "origin": [
+        -25.0,
+        25.0,
+        31.0
+      ],
+      "description": "inside 90 degree bracket corner spine center; orientation per placed room corner"
+    },
+    "contact_pair_local_center": {
+      "origin": [
+        0.0,
+        0.0,
+        4.25
+      ],
+      "description": "midpoint between sensor and magnet envelopes"
+    },
+    "keypad_wall_mount_datum": {
+      "origin": [
+        0.0,
+        6.0,
+        59.0
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "description": "rear wall-facing backplate face"
+    },
+    "keypad_center": [
+      -520.0,
+      -4550.0,
+      1400.0
+    ],
+    "ece_detector_step_path": "models/ece_fire_detection/ece_fire_detection_module.step"
+  },
+  "footprint_polygons_mm": {
+    "pir_corner_module": [
+      [
+        -40.5,
+        -34.85
+      ],
+      [
+        38.0,
+        -34.85
+      ],
+      [
+        38.0,
+        58.5
+      ],
+      [
+        -40.5,
+        58.5
+      ]
+    ],
+    "contact_pair_module": [
+      [
+        -45.0,
+        -7.5
+      ],
+      [
+        45.0,
+        -7.5
+      ],
+      [
+        45.0,
+        7.0
+      ],
+      [
+        -45.0,
+        7.0
+      ]
+    ],
+    "wall_keypad_module": [
+      [
+        -39.0,
+        -21.491611
+      ],
+      [
+        39.0,
+        -21.491611
+      ],
+      [
+        39.0,
+        6.0
+      ],
+      [
+        -39.0,
+        6.0
+      ]
+    ]
+  },
+  "required_clearances": {
+    "pir_symbolic_coverage_arc": "90 degree symbolic plan arc only; no validated coverage",
+    "contact_gap": "UNKNOWN; geometry shows contact pair envelope only",
+    "keypad_service_clearance": "UNKNOWN"
+  },
+  "unknowns": [
+    "Conceptual geometry only: PIR coverage, contact switching, firmware, RF, alarm logic, tamper detection, and code compliance are not validated.",
+    "Materials, mounting fasteners, contact sensor depth, keypad electronics, power, wiring, and communication protocol UNKNOWN."
+  ]
+}
