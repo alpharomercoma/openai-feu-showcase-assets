@@ -1,0 +1,327 @@
+{
+  "module": "CE structure and floor plan",
+  "cad_units": "mm",
+  "step_path": "models/ce_house/ce_house_module.step",
+  "glb_path": "models/ce_house/ce_house_massing.glb",
+  "dxf_path": "models/ce_house/ce_house_module.dxf",
+  "coordinate_system": {
+    "origin": "house envelope center at floor plane",
+    "x": "left/right; negative is left",
+    "y": "front/rear; negative is front",
+    "z": "up"
+  },
+  "envelope_mm": {
+    "width": 8000.0,
+    "depth": 10000.0,
+    "wall_height": 2700.0
+  },
+  "wall_assumptions_mm": {
+    "exterior": 200.0,
+    "partition": 150.0
+  },
+  "bounding_box_mm": {
+    "min": [
+      -4000.0,
+      -5000.0,
+      -120.0
+    ],
+    "max": [
+      4000.0,
+      6850.0,
+      2700.0
+    ],
+    "size": [
+      8000.0,
+      11850.0,
+      2820.0
+    ],
+    "status": "confirmed by CAD inspect"
+  },
+  "room_polygons": {
+    "living_kitchen": {
+      "polygon": [
+        [
+          -3800.0,
+          -4800.0
+        ],
+        [
+          -700.0,
+          -4800.0
+        ],
+        [
+          -700.0,
+          -800.0
+        ],
+        [
+          -3800.0,
+          -800.0
+        ]
+      ],
+      "centroid": [
+        -2250.0,
+        -2800.0
+      ]
+    },
+    "hallway": {
+      "polygon": [
+        [
+          -700.0,
+          -4800.0
+        ],
+        [
+          700.0,
+          -4800.0
+        ],
+        [
+          700.0,
+          4800.0
+        ],
+        [
+          -700.0,
+          4800.0
+        ]
+      ],
+      "centroid": [
+        0.0,
+        0.0
+      ]
+    },
+    "bath": {
+      "polygon": [
+        [
+          -3800.0,
+          -800.0
+        ],
+        [
+          -700.0,
+          -800.0
+        ],
+        [
+          -700.0,
+          1200.0
+        ],
+        [
+          -3800.0,
+          1200.0
+        ]
+      ],
+      "centroid": [
+        -2250.0,
+        200.0
+      ]
+    },
+    "bedroom_1": {
+      "polygon": [
+        [
+          700.0,
+          -4800.0
+        ],
+        [
+          3800.0,
+          -4800.0
+        ],
+        [
+          3800.0,
+          -1200.0
+        ],
+        [
+          700.0,
+          -1200.0
+        ]
+      ],
+      "centroid": [
+        2250.0,
+        -3000.0
+      ]
+    },
+    "bedroom_2": {
+      "polygon": [
+        [
+          700.0,
+          -1200.0
+        ],
+        [
+          3800.0,
+          -1200.0
+        ],
+        [
+          3800.0,
+          1800.0
+        ],
+        [
+          700.0,
+          1800.0
+        ]
+      ],
+      "centroid": [
+        2250.0,
+        300.0
+      ]
+    },
+    "bedroom_3": {
+      "polygon": [
+        [
+          700.0,
+          1800.0
+        ],
+        [
+          3800.0,
+          1800.0
+        ],
+        [
+          3800.0,
+          4800.0
+        ],
+        [
+          700.0,
+          4800.0
+        ]
+      ],
+      "centroid": [
+        2250.0,
+        3300.0
+      ]
+    }
+  },
+  "detector_placements": [
+    {
+      "room": "living_kitchen",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        -2250.0,
+        -2800.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    },
+    {
+      "room": "hallway",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        0.0,
+        0.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    },
+    {
+      "room": "bath",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        -2250.0,
+        200.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    },
+    {
+      "room": "bedroom_1",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        2250.0,
+        -3000.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    },
+    {
+      "room": "bedroom_2",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        2250.0,
+        300.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    },
+    {
+      "room": "bedroom_3",
+      "step_path": "models/ece_fire_detection/ece_fire_detection_module.step",
+      "world_origin": [
+        2250.0,
+        3300.0,
+        2695.0
+      ],
+      "rotation_degrees": [
+        180.0,
+        0.0,
+        0.0
+      ],
+      "ceiling_mount_datum_world_z": 2700.0
+    }
+  ],
+  "genset_placement": {
+    "step_path": "models/me_backup_genset/me_backup_genset_module.step",
+    "world_origin": [
+      0.0,
+      5925.0,
+      0.0
+    ],
+    "footprint_polygon_world_mm": [
+      [
+        -600.0,
+        5600.0
+      ],
+      [
+        600.0,
+        5600.0
+      ],
+      [
+        600.0,
+        6250.0
+      ],
+      [
+        -600.0,
+        6250.0
+      ]
+    ],
+    "service_clearance_polygon_world_mm": [
+      [
+        -1200.0,
+        5000.0
+      ],
+      [
+        1200.0,
+        5000.0
+      ],
+      [
+        1200.0,
+        6850.0
+      ],
+      [
+        -1200.0,
+        6850.0
+      ]
+    ]
+  },
+  "unknowns": [
+    "Structural capacity UNKNOWN",
+    "Building-code, egress, accessibility, ventilation, fire rating, waterproofing, and energy compliance UNKNOWN",
+    "Door/window products, lintels, materials, and foundations UNKNOWN"
+  ]
+}

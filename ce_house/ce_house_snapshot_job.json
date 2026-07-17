@@ -1,0 +1,29 @@
+{
+  "input": "models/ce_house/ce_house_module.step",
+  "mode": "view",
+  "outputs": [
+    {
+      "path": "/home/ubuntu/openai-2/models/ce_house/snapshots/iso.png",
+      "camera": "iso"
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/ce_house/snapshots/iso_opposite.png",
+      "camera": {
+        "direction": [-1, 1, -0.8]
+      }
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/ce_house/snapshots/top_ortho.png",
+      "camera": "top"
+    },
+    {
+      "path": "/home/ubuntu/openai-2/models/ce_house/snapshots/front_ortho.png",
+      "camera": "front"
+    }
+  ],
+  "render": {
+    "viewLabels": true,
+    "padding": 0.12,
+    "sizeProfile": "assembly-large"
+  }
+}
